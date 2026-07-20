@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+<body bgcolor="lightyellow">
+
+<center>
+    <h1>PSGR KRISHNAMMAL COLLEGE FOR WOMEN</h1>
+    <h2>Student Registration Form</h2>
+</center>
+
+<form>
+<table border="2" cellpadding="10" cellspacing="5" align="center" bgcolor="white">
+
+<tr bgcolor="lightgray">
+    <th colspan="4">Personal Details</th>
+</tr>
+
+<tr>
+    <td>Student Name</td>
+    <td><input type="text" name="sname"></td>
+    <td>Register Number</td>
+    <td><input type="text" name="regno"></td>
+</tr>
+
+<tr>
+    <td>Father Name</td>
+    <td><input type="text" name="fname"></td>
+    <td>Mother Name</td>
+    <td><input type="text" name="mname"></td>
+</tr>
+
+<tr>
+    <td>Date of Birth</td>
+    <td><input type="date" name="dob"></td>
+    <td>Gender</td>
+    <td>
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female"> Female
+    </td>
+</tr>
+
+<tr bgcolor="lightgray">
+    <th colspan="4">Contact Details</th>
+</tr>
+
+<tr>
+    <td>Email ID</td>
+    <td><input type="email" name="email"></td>
+    <td>Mobile Number</td>
+    <td><input type="text" name="mobile"></td>
+</tr>
+
+<tr>
+    <td>Address</td>
+    <td colspan="3"><textarea name="address" rows="4" cols="50"></textarea></td>
+</tr>
+
+<tr>
+    <td>City</td>
+    <td><input type="text" name="city"></td>
+    <td>Pincode</td>
+    <td><input type="text" name="pincode"></td>
+</tr>
+
+<tr bgcolor="lightgray">
+    <th colspan="4">Academic Details</th>
+</tr>
+
+<tr>
+    <td>Department</td>
+    <td>
+        <select name="dept">
+            <option>Computer Science</option>
+            <option>Information Technology</option>
+            <option>BCA</option>
+            <option>Mathematics</option>
+        </select>
+    </td>
+    <td>Year</td>
+    <td>
+        <select name="year">
+            <option>I Year</option>
+            <option>II Year</option>
+            <option>III Year</option>
+            <option>IV Year</option>
+        </select>
+    </td>
+</tr>
+
+<tr>
+    <td>Section</td>
+    <td><input type="text" name="section"></td>
+    <td>Mode</td>
+    <td>
+        <input type="radio" name="mode" value="day"> Day Scholar
+        <input type="radio" name="mode" value="hostel"> Hosteller
+    </td>
+</tr>
+
+<tr bgcolor="lightgray">
+    <th colspan="4">Skills and Interests</th>
+</tr>
+
+<tr>
+    <td>Hobbies</td>
+    <td colspan="3">
+        <input type="checkbox" name="hobby1"> Reading
+        <input type="checkbox" name="hobby2"> Singing
+        <input type="checkbox" name="hobby3"> Drawing
+        <input type="checkbox" name="hobby4"> Sports
+    </td>
+</tr>
+
+<tr>
+    <td>Known Languages</td>
+    <td colspan="3">
+        <input type="checkbox" name="lang1"> Tamil
+        <input type="checkbox" name="lang2"> English
+        <input type="checkbox" name="lang3"> Hindi
+        <input type="checkbox" name="lang4"> French
+    </td>
+</tr>
+
+<tr>
+    <td>Interested Club</td>
+    <td colspan="3">
+        <select name="club">
+            <option>Entrepreneurship Club</option>
+            <option>Coding Club</option>
+            <option>UI UX Club</option>
+            <option>Communication Club</option>
+        </select>
+    </td>
+</tr>
+
+<tr bgcolor="lightgray">
+    <th colspan="4">Upload and Login Details</th>
+</tr>
+
+<tr>
+    <td>Upload Photo</td>
+    <td><input type="file" name="photo"></td>
+    <td>Password</td>
+    <td><input type="password" name="password"></td>
+</tr>
+
+<tr>
+    <td>Remarks</td>
+    <td colspan="3"><textarea name="remarks" rows="3" cols="50"></textarea></td>
+</tr>
+
+<tr>
+    <td colspan="4" align="center">
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+        <input type="button" value="Preview">
+    </td>
+</tr>
+
+</table>
+</form>
+
+</body>
+</html>

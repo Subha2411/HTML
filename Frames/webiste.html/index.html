@@ -1,0 +1,25 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>HTML Tutorial Website</title>
+  </head>
+
+  <frameset rows="90,*,70" border="0">
+    <frame src="top.html" name="topFrame" noresize scrolling="no">
+
+    <frameset cols="22%,*,24%" border="0">
+      <frame src="left.html" name="leftFrame" noresize scrolling="auto">
+      <frame src="main.html" name="mainFrame" noresize scrolling="auto">
+      <frame src="right.html" name="rightFrame" noresize scrolling="auto">
+    </frameset>
+
+    <frame src="bottom.html" name="bottomFrame" noresize scrolling="no">
+  </frameset>
+
+  <noframes>
+    <body>
+      Your browser does not support frames.
+    </body>
+  </noframes>
+</html>

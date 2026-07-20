@@ -1,0 +1,138 @@
+<!-- main.html -->
+<!doctype html>
+<html>
+  <head>
+    <title>Main Frame</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: white;
+        color: #222;
+        padding: 18px;
+        box-sizing: border-box;
+      }
+      h1 {
+        margin: 0 0 8px;
+        color: #1b2f6b;
+        font-size: 30px;
+      }
+      h2 {
+        color: #0f8a2d;
+        margin: 18px 0 8px;
+        font-size: 20px;
+      }
+      .note {
+        background: #f2f8e9;
+        border: 1px solid #cde3b1;
+        border-radius: 10px;
+        padding: 14px;
+        margin: 12px 0 18px;
+      }
+      .box {
+        background: #fff7db;
+        border: 1px solid #e6d28b;
+        border-radius: 10px;
+        padding: 14px;
+        margin: 14px 0;
+        font-family: Consolas, monospace;
+        white-space: pre-wrap;
+        font-size: 13px;
+      }
+      .two {
+        display: flex;
+        gap: 14px;
+        align-items: flex-start;
+      }
+      .half {
+        width: 50%;
+      }
+      ul {
+        margin-top: 8px;
+      }
+      .mini {
+        background: #f7fbff;
+        border: 1px solid #d1dff4;
+        border-radius: 10px;
+        padding: 12px;
+      }
+      .btn {
+        display: inline-block;
+        margin-top: 10px;
+        text-decoration: none;
+        background: #1e4fa8;
+        color: white;
+        padding: 10px 14px;
+        border-radius: 8px;
+        font-size: 14px;
+      }
+      .btn:hover {
+        background: #153b7e;
+      }
+      .case {
+        background: #eef7ff;
+        border-left: 4px solid #1e4fa8;
+        padding: 12px;
+        margin-top: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>1. What is HTML?</h1>
+    <hr />
+
+    <div class="note">
+      HTML stands for HyperText Markup Language. It is the language used to
+      build and structure web pages. Think of HTML as the skeleton of a website.
+    </div>
+
+    <h2>Real-world use</h2>
+    <ul>
+      <li>
+        Websites use HTML for headings, paragraphs, links, images, forms, and
+        buttons.
+      </li>
+      <li>News sites use HTML to structure articles.</li>
+      <li>
+        Online stores use HTML for product cards, checkout forms, and menus.
+      </li>
+    </ul>
+
+    <h2>Basic example</h2>
+    <div class="box">
+      &lt;!DOCTYPE html&gt; &lt;html&gt; &lt;head&gt; &lt;title&gt;My First
+      Page&lt;/title&gt; &lt;/head&gt; &lt;body&gt; &lt;h1&gt;Hello,
+      World!&lt;/h1&gt; &lt;p&gt;This is my first HTML page.&lt;/p&gt;
+      &lt;/body&gt; &lt;/html&gt;
+    </div>
+
+    <div class="two">
+      <div class="half">
+        <h2>Case-based question</h2>
+        <div class="case">
+          You are building a login page. Which HTML element should wrap the
+          email and password fields, and why?
+          <br /><br />
+          Answer idea, <strong>form</strong>, because it groups inputs and sends
+          user data.
+        </div>
+
+        <a class="btn" href="project1.html" target="mainFrame"
+          >Go to Mini Project</a
+        >
+      </div>
+
+      <div class="half">
+        <h2>What the learner should understand</h2>
+        <div class="mini">
+          <ul>
+            <li>HTML is not a programming language.</li>
+            <li>Tags tell the browser what content means.</li>
+            <li>Elements are the building blocks of webpages.</li>
+            <li>Every real website uses HTML somewhere.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

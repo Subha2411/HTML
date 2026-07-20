@@ -1,0 +1,82 @@
+<!-- top.html -->
+<!doctype html>
+<html>
+  <head>
+    <title>Top Frame</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(90deg, #0a1b3d, #123c75);
+        color: white;
+      }
+      .bar {
+        height: 90px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 18px;
+        box-sizing: border-box;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .logo {
+        width: 44px;
+        height: 44px;
+        border-radius: 8px;
+        background: #ff6a00;
+        color: white;
+        font-weight: bold;
+        font-size: 24px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      h1 {
+        margin: 0;
+        font-size: 26px;
+      }
+      p {
+        margin: 3px 0 0;
+        font-size: 12px;
+        opacity: 0.9;
+      }
+      .nav a {
+        text-decoration: none;
+        color: white;
+        background: rgba(255, 255, 255, 0.12);
+        padding: 8px 12px;
+        border-radius: 18px;
+        margin-left: 6px;
+        font-size: 13px;
+      }
+      .nav a:hover {
+        background: rgba(255, 255, 255, 0.24);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="bar">
+      <div class="brand">
+        <div class="logo">H</div>
+        <div>
+          <h1>HTML <font color="#ffd32a">TUTORIAL</font></h1>
+          <p>
+            Learn HTML from zero to advanced with examples, quizzes, and mini
+            projects
+          </p>
+        </div>
+      </div>
+
+      <div class="nav">
+        <a href="about.html" target="mainFrame">About</a>
+        <a href="main.html" target="mainFrame">Lessons</a>
+        <a href="quiz.html" target="mainFrame">Quiz</a>
+        <a href="project1.html" target="mainFrame"> Mini Project </a>
+      </div>
+    </div>
+  </body>
+</html>
