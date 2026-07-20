@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task Deletion Confirmation & Feedback</title>
+</head>
+<body bgcolor="Teal">
+
+<center>
+    <h1>Task Deletion Confirmation & Feedback</h1>
+    <button onclick="deleteTask()">Delete Task</button>
+</center>
+
+<script>
+function deleteTask()
+{
+    alert("Task selected for deletion.");
+
+    var sure = confirm("Do you really want to delete this task?");
+
+    if(sure)
+    {
+        var reason = prompt("Enter the reason or remark for deletion:");
+        if(reason == null || reason == "")
+        {
+            alert("Task deleted. No reason given.");
+        }
+        else
+        {
+            alert("Task deleted.\nReason: " + reason);
+        }
+    }
+    else
+    {
+        alert("Deletion cancelled.");
+    }
+}
+</script>
+
+</body>
+</html>
